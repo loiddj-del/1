@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Página Web</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+    body {
+      line-height: 1.6;
+      color: #1f2937;
+      background-color: #f9fafb;
+    }
+    header {
+      background-color: #111827;
+      color: #ffffff;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    nav a {
+      color: #d1d5db;
+      text-decoration: none;
+      margin-left: 1.5rem;
+      font-size: 0.95rem;
+    }
+    nav a:hover {
+      color: #ffffff;
+    }
+    .hero {
+      text-align: center;
+      padding: 4rem 1.5rem;
+      background-color: #ffffff;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    .hero h1 {
+      font-size: 2.25rem;
+      margin-bottom: 0.75rem;
+    }
+    .hero p {
+      color: #4b5563;
+      max-width: 600px;
+      margin: 0 auto 1.5rem;
+    }
+    .btn {
+      display: inline-block;
+      background-color: #2563eb;
+      color: #ffffff;
+      padding: 0.75rem 1.5rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .btn:hover {
+      background-color: #1d4ed8;
+    }
+    .features {
+      max-width: 960px;
+      margin: 3rem auto;
+      padding: 0 1.5rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: #ffffff;
+      padding: 1.5rem;
+      border-radius: 8px;
+      border: 1px solid #e5e7eb;
+    }
+    .card h2 {
+      font-size: 1.15rem;
+      margin-bottom: 0.5rem;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: #6b7280;
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>MiMarca</strong>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section id="inicio" class="hero">
+    <h1>Bienvenido a mi sitio web</h1>
+    <p>Una plantilla limpia, moderna y adaptable a celulares y computadoras.</p>
+    <a href="#contacto" class="btn">Contáctame</a>
+  </section>
+
+  <section id="servicios" class="features">
+    <div class="card">
+      <h2>Diseño limpio</h2>
+      <p>Estructura clara y fácil de leer en cualquier pantalla.</p>
+    </div>
+    <div class="card">
+      <h2>Rápido de editar</h2>
+      <p>Todo el código está en un solo archivo para probarlo al instante.</p>
+    </div>
+    <div class="card">
+      <h2>Listo para crecer</h2>
+      <p>Puedes agregar secciones, formularios o estilos cuando lo necesites.</p>
+    </div>
+  </section>
+
+  <footer id="contacto">
+    <p>© 2026 MiMarca. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
